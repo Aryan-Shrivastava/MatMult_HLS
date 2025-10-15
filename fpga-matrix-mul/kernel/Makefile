@@ -4,8 +4,8 @@
 VPP ?= v++
 TARGET ?= hw
 PLATFORM ?= $(PLATFORM) # expect from env
-KERNEL := vadd
-SRC := vadd.cpp
+KERNEL := mmult
+SRC := mmult.cpp
 
 BUILD_DIR := build
 XO := $(BUILD_DIR)/$(KERNEL).xo
